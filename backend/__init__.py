@@ -1,0 +1,1 @@
+"""Skill Trend Analyzer backend."""

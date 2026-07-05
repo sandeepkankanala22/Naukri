@@ -1,0 +1,77 @@
+:root {
+  --primary: #0d6efd;
+  --bg: #f8f9fa;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-card .stat-label {
+  color: #6c757d;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.learn-section {
+  background: linear-gradient(135deg, #fff9e6 0%, #ffffff 100%);
+  border-left: 4px solid #ffc107 !important;
+}
+
+.learn-list {
+  columns: 2;
+  column-gap: 2rem;
+  padding-left: 1.25rem;
+}
+
+.learn-list li {
+  padding: 0.35rem 0;
+  font-weight: 500;
+}
+
+.rank-list .rank-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.rank-list .rank-item:last-child {
+  border-bottom: none;
+}
+
+.rank-list .rank-badge {
+  background: #e9ecef;
+  color: #495057;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 1rem;
+}
+
+.combo-badge {
+  background: #e7f1ff;
+  color: #0d6efd;
+  padding: 0.4rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.json-paste {
+  font-size: 0.75rem;
+  background: #fafbfc;
+}
+
+@media (max-width: 768px) {
+  .learn-list {
+    columns: 1;
+  }
+}
